@@ -1,0 +1,13 @@
+household_type,product_keyword,estimated_days
+1_adult,pastă de dinți,35
+1_adult,șampon,30
+1_adult,săpun,20
+2_adulti,pastă de dinți,28
+2_adulti,șampon,24
+2_adulti,săpun,18
+2_adulti_1_copil,pastă de dinți,25
+2_adulti_1_copil,șampon,20
+2_adulti_1_copil,săpun,14
+2_adulti_1_adolescent,pastă de dinți,22
+2_adulti_1_adolescent,șampon,17
+2_adulti_1_adolescent,săpun,12
